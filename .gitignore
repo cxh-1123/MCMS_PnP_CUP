@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# data / results / models
+data/
+results/
+model/
+pretrained_models/
+
+# large scientific data
+*.mat
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.zip
+*.rar
+*.7z
+*.pth
+*.pt
+*.h5
+*.onnx
